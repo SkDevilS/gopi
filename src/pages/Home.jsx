@@ -38,7 +38,7 @@ const Home = () => {
       <section style={{ backgroundColor: 'var(--primary)', color: 'white', padding: '6rem 0', position: 'relative', overflow: 'hidden' }}>
         <div className="container" style={{ position: 'relative', zIndex: 10 }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '4rem', flexWrap: 'wrap' }}>
-            <div style={{ flex: '1 1 500px', maxWidth: '600px' }}>
+            <div className="hero-content" style={{ flex: '1 1 100%', minWidth: '280px', maxWidth: '600px' }}>
               <h1 style={{ fontSize: '3.5rem', fontWeight: 800, lineHeight: 1.2, marginBottom: '1.5rem' }}>
                 Fast, Secure, & <span style={{ color: 'var(--accent)' }}>Reliable</span> Delivery
               </h1>
@@ -65,7 +65,7 @@ const Home = () => {
                 </div>
               </div>
             </div>
-            <div style={{ flex: '1 1 400px', display: 'flex', justifyContent: 'center' }}>
+            <div className="hero-img-container" style={{ flex: '1 1 100%', minWidth: '280px', display: 'flex', justifyContent: 'center' }}>
               <img
                 src="/hero-cartoon.png"
                 alt="Fast and reliable courier delivery"
@@ -179,7 +179,7 @@ const Home = () => {
           {!isSubmitted ? (
             <div style={{ background: 'white', padding: '2.5rem', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-md)' }}>
               <form onSubmit={handleSubmit}>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '1.5rem' }}>
+                <div className="responsive-grid-2" style={{ display: 'grid', gap: '1.5rem', marginBottom: '1.5rem' }}>
                   <div className="form-group">
                     <label htmlFor="origin">Pickup City</label>
                     <div style={{ position: 'relative' }}>
@@ -219,7 +219,7 @@ const Home = () => {
                   </div>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '2rem' }}>
+                <div className="responsive-grid-2" style={{ display: 'grid', gap: '1.5rem', marginBottom: '2rem' }}>
                   <div className="form-group">
                     <label htmlFor="packageType">Package Type</label>
                     <div style={{ position: 'relative' }}>

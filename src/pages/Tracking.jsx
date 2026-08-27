@@ -55,7 +55,7 @@ const Tracking = () => {
           </div>
 
           <div style={{ background: 'white', padding: '2rem', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-md)', marginBottom: '2rem' }} className="no-print">
-            <form onSubmit={handleTrack} style={{ display: 'flex', gap: '1rem' }}>
+            <form onSubmit={handleTrack} className="flex-col-mobile">
               <div style={{ position: 'relative', flex: 1 }}>
                 <Search size={20} style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
                 <input 

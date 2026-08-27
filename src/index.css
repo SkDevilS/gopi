@@ -252,6 +252,16 @@ ul {
 .delay-100 { animation-delay: 100ms; }
 .delay-200 { animation-delay: 200ms; }
 
+/* Responsive Utilities */
+.responsive-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.flex-col-mobile {
+  display: flex;
+  gap: 1rem;
+}
+
 /* Modal/Alert */
 .success-card {
   background: white;
@@ -271,8 +281,74 @@ ul {
   margin-bottom: 1.5rem;
 }
 
+/* Mobile Responsiveness */
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+}
+
 @media (max-width: 768px) {
-  .nav-links {
+  /* Navbar Mobile */
+  .mobile-menu-btn {
+    display: block;
+  }
+  
+  .nav-btn-desktop {
     display: none;
   }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    border-top: 1px solid #E2E8F0;
+  }
+
+  .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  
+  .nav-link {
+    display: inline-block;
+    padding: 0.5rem 0;
+    font-size: 1.1rem;
+  }
+
+  /* Typography & Padding */
+  h1 { font-size: 2.2rem !important; }
+  h2 { font-size: 1.8rem !important; }
+  
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  .responsive-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Modals / Cards */
+  .success-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.8rem !important; }
+  .btn { width: 100%; justify-content: center; }
+  .flex-col-mobile { flex-direction: column; }
 }
